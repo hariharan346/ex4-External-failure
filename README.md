@@ -195,3 +195,4 @@ To resolve the `AccessDeniedException` and restore operation:
 - **Kubernetes Secret Synchronization**: Understood the lifecycle of `SecretStore` and `ExternalSecret` resources and how they map to native Kubernetes secrets.
 - **DevOps Troubleshooting Methodology**: Established a structured path to diagnose complex Kubernetes integrations by systematically checking IAM permissions, controller logs, resource descriptions, and application behavior.
 # ex4-External-failure
+# ex4-External-failure
